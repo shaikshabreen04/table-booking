@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "name": "Sunset Grill",
+    "location": "Downtown",
+    "rating": 4.5,
+    "image": "https://images.unsplash.com/photo-1559339352-11d035aa65de",
+    "description": "A cozy place with a great view of the city skyline.",
+    "tableTypes": {
+      "Standard": 15,
+      "Window": 5,
+      "Family": 3,
+      "Private": 2
+    }
+  },
+  {
+    "id": 2,
+    "name": "Riverbank Bistro",
+    "location": "Riverside",
+    "rating": 4.2,
+    "image": "https://images.unsplash.com/photo-1552566626-52f8b828add9",
+    "description": "Fresh seafood and riverside ambience.",
+    "tableTypes": {
+      "Standard": 12,
+      "Window": 6,
+      "Family": 4,
+      "Private": 1
+    }
+  },
+  {
+    "id": 3,
+    "name": "Mountain View Café",
+    "location": "Uptown",
+    "rating": 4.8,
+    "image": "https://images.unsplash.com/photo-1544025162-d76694265947",
+    "description": "Panoramic mountain views with a relaxed vibe.",
+    "tableTypes": {
+      "Standard": 10,
+      "Window": 8,
+      "Family": 5,
+      "Private": 3
+    }
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "model": "claude-sonnet-4-6",
+  "allow": [
+    "Read",
+    "Write",
+    "Bash(git *)",
+    "Bash(npm *)"
+  ],
+  "deny": [
+    "Read(./.env)",
+    "Write(./production.config.js)"
+  ],
+  "hooks": {
+    "PostToolUse": {
+      "fileExtensions": [".ts", ".tsx"],
+      "command": "npm run lint"
+    }
+  }
+}
